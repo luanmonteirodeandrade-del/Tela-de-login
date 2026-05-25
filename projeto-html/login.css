@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap');
+ 
+*{
+margin: 0;
+padding: 0;
+font-family: "MedievalSharp", cursive;
+box-sizing: 0;
+}
+
+body{
+    background-image:url(img/background2.png);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-size:cover;       
+    background-position: center;   
+    background-repeat: no-repeat;  
+    background-attachment: fixed;
+
+}
+
+.container {
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    padding: 30px 50px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    color:whitesmoke;
+    backdrop-filter: blur(2.5px);
+}
+
+.container h1{
+    font-size: 60px;
+    text-align: center;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px  0px;
+}
+
+.input-box input {
+    width:100% ;
+    height: 100%;
+    background-color: transparent;
+    border:3px solid rgba(255, 255, 255, 0.336); 
+    border-radius: 40px;
+    outline: none;
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    padding: 0 20px 0 2px;
+}
+
+.input-box input::placeholder {
+    color: rgba(255, 255, 255, 0.377);
+    font-size: 20px;
+}  
+.input-box i {
+    position: absolute;
+    right: 20px; 
+    top: 25%;
+   font-size:25px;
+}
+.remmember-forgot {
+    display: flex;
+    justify-content: space-between;
+     margin-bottom: 20px;
+}
+
+.remmember-forgot a {
+    color:rgb(255, 255, 255);
+    
+}
+
+.remmember-forgot a:hover{
+    color:blue;
+}
+
+.register-link {
+    display:flex;
+    justify-content:center;
+    margin-top: 10px;
+    }
+
+.register-link a {
+    color: white;
+}
+.register-link a:hover {
+    color:blue;
+}
+
+.login {
+width: 100%;
+height: 50px;
+border: none;
+border-radius: 40px;
+cursor: pointer;
+font-size:20px ;
+color: #ffffff;
+background-color: transparent;
+font-weight: 600;
+box-shadow: 0 0 10px rgba(255, 255, 255, 0.377);
+}
+
+.login:hover{
+    background-color: rgba(255, 255, 255, 0.747);
+    border:3px solid rgba(255, 255, 255, 0.336);
+    color: #000000;
+    
+}
